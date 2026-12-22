@@ -12,3 +12,5 @@
 - 由于签名不同，将无法正常进行版本更新
 ## 免责声明
 本项目仅用于个人学习与研究。库街区商标、版权及相关内容归原权利人所有。使用修改版 App 可能违反相关服务条款，由此产生的账号风险由使用者自行承担。请勿用于商业或非法用途。
+
+This project is intended solely for personal learning and research. The trademarks, copyrights, and related content of KuroBBS belong to their respective rights holders. Using a modified version of the App may violate the relevant terms of service, and any account-related risks arising therefrom are borne solely by the user. Do not use it for commercial or illegal purposes.
